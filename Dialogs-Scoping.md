@@ -3,7 +3,7 @@
 
 ## Additional documentation
 
-MyBalsamiq Mockups: https://cwrc.mybalsamiq.com/projects/namedentitiespopupsredesign/grid (under construction)
+MyBalsamiq Mockups: https://cwrc.mybalsamiq.com/projects/namedentitiespopupsredesign/grid 
 
 Entity mappings: https://docs.google.com/spreadsheets/d/1Zq2okZkO2BBhspuORZSRgicZdxUhidQzMf5wnwD9DiQ/edit#gid=0
 
