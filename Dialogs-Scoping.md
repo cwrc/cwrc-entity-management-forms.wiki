@@ -7,6 +7,11 @@ MyBalsamiq Mockups: https://cwrc.mybalsamiq.com/projects/namedentitiespopupsrede
 
 Entity mappings: https://docs.google.com/spreadsheets/d/1Zq2okZkO2BBhspuORZSRgicZdxUhidQzMf5wnwD9DiQ/edit#gid=0
 
+TEI templates:
+* https://github.com/cwrc/CWRC-Schema/blob/master/templates/person_entity_TEI_template.xml
+* https://github.com/cwrc/CWRC-Schema/blob/master/templates/organization_entity_TEI_template.xml
+* https://github.com/cwrc/CWRC-Schema/blob/master/templates/place_entity_TEI_template.xml
+
 ## API Documentation
 
 The Dialogs will need to make calls to online API to create new entities: you can make a POST request that will save chunk of XML into Fedora object (can re-use from previous dialogs). 
@@ -55,4 +60,6 @@ Proposal for defining a list of collections:
 `}`
 
 
-
+## Relevant GitHUb Issues
+* https://github.com/cwrc/CWRC-PublicEntityDialogs/issues/12
+* https://github.com/cwrc/CWRC-PublicEntityDialogs/issues/2
