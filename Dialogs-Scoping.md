@@ -59,7 +59,17 @@ Proposal for defining a list of collections:
   `}`
 `}`
 
+## Reuse
 
+The primary purpose of the entity management forms is to allow us to create TEI entities within CWRC.
+In addition to this, the forms should be built with reuse in mind. This means that the code in this repository should be structured and developed such that external developers could take it and implement it in a different environment with little to no changes to the front end of the forms and custom built back end to connect the forms to their storage. 
+
+The premise is that the forms should facilitate the creation of valid TEI documents moulded on the model of the entity templates referenced at the top of this wiki, pieced together from the user input provided in the form fields and employing the xpaths specified in the [entity mappings](https://docs.google.com/spreadsheets/d/1Zq2okZkO2BBhspuORZSRgicZdxUhidQzMf5wnwD9DiQ/edit#gid=0) document.
+
+Since TEI is the standard DH encoding schema and the entity templates we put together are conformant with community practice (as attested by J. Cumming's endorsement of them) it is likely that other adopters of CWRC-Writer would be interesting in hooking the forms to their internal storage system, hence the need to make sure that people would be able to plug the forms on top of a different storage with as little modifications to the code as possible. 
+
+
+ 
 ## Relevant GitHUb Issues
 * https://github.com/cwrc/CWRC-PublicEntityDialogs/issues/12
 * https://github.com/cwrc/CWRC-PublicEntityDialogs/issues/2
